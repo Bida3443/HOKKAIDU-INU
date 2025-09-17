@@ -112,7 +112,7 @@ export default function Home() {
              <div className="bg-white/40 backdrop-blur-sm p-10 rounded-xl max-w-xl md:w-1/2 mx-5 w-fit text-left tracking-4 ">
               <p className="text-red-600 mb-3 font-semibold">History</p> 
               <h2 className="text-black md:text-xl text-2xl font-bold mb-4">The Origin</h2> 
-              <p className="text-black leading-relaxed"> From the chaos of the early meme wars, a Shiba warrior rose. Born of the people's will for something greater, Hokkaidu Inu took his first step into legend. </p>
+              <p className="text-black leading-relaxed"> From the chaos of the early meme wars, a Shiba warrior rose. Born of the people&apos;s will for something greater, Hokkaidu Inu took his first step into legend. </p>
                </div> {/* Image */}
               <div className="relative rounded-2xl shadow-lg bg-transparent object-contain md:w-125 w-100 md:h-140 h-80 overflow-hidden"> {/* <img src="/manga-warrior.png" alt="Manga Warrior" className="max-h-100 rounded-xl w-120" /> */} 
             <Image 
@@ -223,7 +223,7 @@ export default function Home() {
           </h2>
           <p className="text-gray-800 sm:w-220 w-100">
             HOKK represents the fusion of art and finance, community and
-            culture. We're not just building a token - we're crafting a legend
+            culture. We&apos;re not just building a token - we&apos;re crafting a legend
             that will echo through the ages.
           </p>
 
@@ -369,10 +369,10 @@ export default function Home() {
           <div>
             <div className="flex flex-col justify-center items-center border-2 rounded-xl h-70 mx-4 w-fit m-10 mt-6 bg-white">
               <h1 className="text-red-500 font-bold text-[18px] m-5">
-                The Warrior's Code
+                The Warrior&apos;s Code
               </h1>
               <p className="text-black text-[15px] font-serif w-fit md:w-230 ">
-                Every great legend follows a code. HOKK's tokenomics embody the
+                Every great legend follows a code. HOKK&apos;s tokenomics embody the
                 warrior spirit:
                 <span className="text-red-500">
                   transparent, immutable, and community-first.
@@ -436,7 +436,7 @@ export default function Home() {
               Be Part of the Movement
             </h1>
             <p className="text-black text-[16px] font-serif">
-              This isn't just about tokens or charts. This is about being part
+              This isn&apos;t just about tokens or charts. This is about being part
               of something bigger - a cultural phenomenon that bridges art,
               community, and the future of decentralized finance.{" "}
               <span className="font-bold">The legend continues with you.</span>
@@ -466,7 +466,7 @@ export default function Home() {
               </div>
               <p className="text-black text-[12px] leading-6 text-center md:text-start">
                 From the ashes of adversity rises the ultimate warrior. Join the
-                community-driven movement that's redefining what it means to be
+                community-driven movement that&apos;s redefining what it means to be
                 legendary.
               </p>
               <p className="text-black border-1 border-pink-200 bg-amber-100 w-75 justify-center text-[12px] rounded-md p-2  leading-5">
@@ -552,7 +552,7 @@ export default function Home() {
         <div className="flex justify-center m-10">
           <div className="flex flex-col justify-center items-center text-center border-2 rounded-xl w-220 h-35  bg-white space-y-3 border-gray-200">
             <h1 className="text-red-500 font-bold text-[18px]">
-              "In the realm of memes and dreams, only the legendary survive."
+              &apos;In the realm of memes and dreams, only the legendary survive.&apos;
             </h1>
             <h2 className="text-black text-[13px]">
               Contract Renounced • Liquidity Burned • Community Owned
